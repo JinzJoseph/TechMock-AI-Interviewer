@@ -38,7 +38,7 @@ The application follows a microservice architecture with three main components:
 
 ### 🤖 AI-Powered Question Generation
 - Dynamically generate interview questions using Ollama.
-- Use the Mistral language model for question generation.
+- Use the llama3.1 language model for question generation.
 - Support different technical roles and difficulty levels.
 
 ### 🧠 Intelligent Answer Evaluation
@@ -94,7 +94,7 @@ The application uses a three-layer architecture.
                  v                    v
             +---------+         +-------------+
             | Ollama  |         | OpenAI      |
-            | Mistral |         | Whisper     |
+            | llama 3.1  |         | Whisper     |
             +---------+         +-------------+
 ```
 
@@ -103,7 +103,7 @@ The application uses a three-layer architecture.
 1. User registers or logs into the application.
 2. User configures an interview by selecting a role, difficulty, and interview type.
 3. Backend requests interview questions from the AI microservice.
-4. AI service generates questions using Ollama and Mistral.
+4. AI service generates questions using Ollama and llama 3.1.
 5. User answers questions through voice recording or the coding editor.
 6. Backend forwards audio and code submissions to the AI service.
 7. Whisper transcribes voice responses into text.
@@ -146,7 +146,7 @@ The application uses a three-layer architecture.
 | Python | AI service development |
 | FastAPI | AI microservice API |
 | Ollama | Local LLM execution |
-| Mistral | Question generation |
+| llama 3.1 | Question generation |
 | OpenAI Whisper | Speech-to-text transcription |
 | PyDub | Audio processing |
 | FFmpeg | Audio conversion and processing |
@@ -284,7 +284,7 @@ Install Ollama and download the model configured for your project.
 For example:
 
 ```bash
-ollama pull mistral
+ollama pull llama 3.1
 ```
 
 Start Ollama and ensure the AI microservice can communicate with it.
